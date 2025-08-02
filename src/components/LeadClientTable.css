@@ -1,0 +1,83 @@
+.table-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+  font-size: 14px;
+  min-width: 200px;
+}
+
+.virtual-scroll-wrapper {
+  overflow-x: auto;
+  border: 1px solid #ccc;
+}
+
+.virtual-table-wrapper {
+  min-width: 1300px;
+  position: relative;
+}
+
+.table-header {
+  display: flex;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.table-row {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  background-color: white;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+  background-color: #f9f9f9;
+}
+
+.lead-row {
+  background-color: #e6f7ff;
+  font-weight: bold;
+  border-top: 1px solid #bbb;
+}
+
+/* Highlight inactive clients */
+.client-row.inactive-row {
+  background-color: #fff8f8;
+  color: #999;
+}
+
+.cell {
+  flex: 0 0 180px;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 180px;
+  box-sizing: border-box;
+}
+
+/* Sticky first column (Client Name) */
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: white;
+  z-index: 20;
+  min-width: 200px;
+  max-width: 200px;
+  border-right: 1px solid #ccc;
+}
